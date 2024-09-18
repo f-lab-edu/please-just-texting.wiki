@@ -1,6 +1,8 @@
 <h1 align="center"> Please Just Texting</h1>
 <p align="center">A repository dedicated to promoting text-based communication, discouraging the use of images or other media. Ideal for those who prefer simplicity and clarity in their exchanges.</p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/f-lab-edu/please-just-texting/0dca576417ab5f28eb80acccd85d88b82129263e/logo.svg" width=240></p>
+
 ## Getting Started
 
 ### Installation
@@ -13,7 +15,7 @@ make
 
 ## Architecture
 
-![architecture](./assets/architecture.png)
+![](https://github.com/f-lab-edu/please-just-texting/blob/main/assets/architecture.png?raw=true)
 
 ## Tech Stack
 
