@@ -72,5 +72,5 @@ mypy .
 - [Login](https://github.com/f-lab-edu/please-just-texting/wiki/Login) 
 - [Authentication](https://github.com/f-lab-edu/please-just-texting/wiki/Authentication)
 
-### Service
+### Calendar Service
 - [Add Event](https://github.com/f-lab-edu/please-just-texting/wiki/Service) 
