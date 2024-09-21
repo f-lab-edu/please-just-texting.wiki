@@ -69,7 +69,11 @@ mypy .
 
 ## Features
 ### Login and Authentication
-- [Login](https://github.com/f-lab-edu/please-just-texting/wiki/Login) 
+- [Login](https://github.com/f-lab-edu/please-just-texting/wiki/Login)
+- singup
+- recovery_name
+- reset_passowrd
+- delete
 - [Authentication](https://github.com/f-lab-edu/please-just-texting/wiki/Authentication)
 
 ### Calendar Service
