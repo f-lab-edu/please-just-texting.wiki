@@ -68,8 +68,8 @@ mypy .
 
 
 ## Features
-### Login and Authentication
-- [Login](https://github.com/f-lab-edu/please-just-texting/wiki/Login)
+### Account and Authentication
+- [signin](https://github.com/f-lab-edu/please-just-texting/wiki/signin)
 - singup
 - recovery_name
 - reset_passowrd
