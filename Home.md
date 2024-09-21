@@ -99,18 +99,14 @@ mypy .
 .
 ├── Dockerfile
 ├── README.md
-├── __pycache__
-│   └── test.cpython-311.pyc
 ├── alembic
 │   ├── README
-│   ├── __pycache__
 │   ├── env.py
 │   ├── script.py.mako
 │   └── versions
 ├── alembic.ini
 ├── app
 │   ├── __init__.py
-│   ├── __pycache__
 │   ├── dependencies.py
 │   ├── main.py
 │   ├── models
@@ -124,11 +120,6 @@ mypy .
 ├── assets
 │   └── architecture.png
 ├── aws
-│   ├── README.md
-│   ├── THIRD_PARTY_LICENSES
-│   ├── dist
-│   └── install
-├── awscliv2.zip
 ├── credentials.json
 ├── docker-compose.yml
 ├── logo.svg
