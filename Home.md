@@ -69,6 +69,18 @@ isort .
 mypy .
 ```
 
+## Requriement
+### Python
+- FastAPI
+- Swagger
+- SQL Alchemy
+- pytest or unittest
+- JWT
+### Database
+- PostgreSQL
+### Redis
+### Docker
+### AWS
 
 ## Features
 ### Account and Authentication
